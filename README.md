@@ -21,9 +21,7 @@
 
 ## Everything is political
 
-**We find ourselves in a gray zone straddling democracy and authoritarianism.**
-
-**The choice is ours.**
+**We find ourselves in a gray zone straddling democracy and authoritarianism — the choice is ours.**
 
 See below for tools to understand, engage, empower civic engagement and uphold human rights, and to escape manufactured realities, and reclaim effective political power:
 
