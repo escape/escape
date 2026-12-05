@@ -23,21 +23,13 @@
 
 **We find ourselves in a gray zone straddling democracy and authoritarianism — the choice is ours.**
 
-See below for tools to understand, engage, empower civic engagement and uphold human rights, and to escape manufactured realities, and reclaim effective political power:
-
-### ↓ My repos
-
-**Scroll down for the pinned projects I’m building for this mission.**
-
-### ↓ (New, in progress) Curated Resources
-
 #### Awesome Privacy
 
 List of free, open source and privacy respecting services and alternatives to privative services
 
 [https://github.com/pluja/awesome-privacy](https://github.com/pluja/awesome-privacy)
 
-#### Privacy Guides (disponibile anche in italiano)
+#### Privacy Guides
 
 Privacy Guides is an impartial, non-profit organization that is focused on building a strong privacy advocacy community and delivering the best digital privacy and consumer technology rights advice on the internet.
 
