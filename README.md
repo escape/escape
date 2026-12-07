@@ -2,7 +2,7 @@
 
 ![Aipocalypse Poster Image](aipocalypse-3.jpg "Steel Sculpture")
 
-*Aipocalypse Poster Image — Steel Sculpture, 1m tall.*
+*[Aipocalypse](https://instagram.com/aipocalypse) Poster Image — Steel Sculpture, 1m tall.*
 
 ## Contact
 
