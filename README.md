@@ -2,7 +2,7 @@
 
 ![Aipocalypse Poster Image](aipocalypse-3.jpg "Steel Sculpture")
 
-*Music On New York, 2017. Hand-crafted copper sculpture, 1m high, featuring a minimalist geometric interpretation of the Statue of Liberty crown merged with the Music On logo design. One of over 180 similar sculptures produced for Music On campaigns spanning 2013 to 2019.*
+*Aipocalypse Poster Image — Steel Sculpture, 1m tall.*
 
 ## Contact
 
